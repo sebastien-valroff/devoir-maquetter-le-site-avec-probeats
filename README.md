@@ -7,7 +7,8 @@ Création de la maquette du site e-commerce Probeats via Figma
 - [x] Accueil — maquette mobile
 - [x] Produits — wireframe desktop
 - [ ] Produits — wireframe mobile
-- [ ] Commande — wireframes desktop et mobile
+- [x] Commande — wireframes desktop
+- [ ] Commande — wireframes mobile
 - [ ] À propos — wireframes desktop et mobile
 - [ ] Assistance — wireframes desktop et mobile
 
